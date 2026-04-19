@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LocalFix — Hyperlocal Services in Davangere</title>
+  <meta name="description" content="Find trusted plumbers, electricians, mechanics and more near you in Davangere. Book same-day service with verified local pros." />
+  <link rel="stylesheet" href="css/style.css" />
+  <!-- Google Fonts loaded via CSS @import -->
+</head>
+<body>
+
+<!-- ============================================
+     NAVIGATION (shared across all pages)
+     ============================================ -->
+<nav>
+  <div class="nav-logo" onclick="goPage('home')">Local<span>Fix</span></div>
+  <div class="nav-links">
+    <a id="nav-home"     onclick="goPage('home')"     class="active">Home</a>
+    <a id="nav-services" onclick="goPage('services')">Services</a>
+    <a id="nav-profile"  onclick="goPage('profile')">Profile</a>
+    <a id="nav-book"     onclick="goPage('book')">Book</a>
+    <a id="nav-auth"     onclick="goPage('auth')" class="nav-cta">Login</a>
+  </div>
+</nav>
+
+
+<!-- ============================================
+     PAGE 1: HOME
+     ============================================ -->
+<div id="page-home" class="page active">
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-eyebrow">&#9679; Live in Davangere &nbsp;&middot;&nbsp; 200+ Verified Pros</div>
+    <h1>Your neighbourhood<br><em>service experts</em><br>one tap away</h1>
+    <p>Book trusted plumbers, electricians, mechanics &amp; more — same-day service, upfront pricing.</p>
+    <div class="hero-btns">
+      <button class="btn btn-primary" onclick="goPage('services')">&#128269; Find a Service</button>
+      <button class="btn btn-secondary" onclick="goPage('auth')">Join as a Pro &rarr;</button>
+    </div>
+  </section>
+
+  <!-- Stats Bar -->
+  <div class="stats-bar">
+    <div class="stat"><div class="stat-num">2,400+</div><div class="stat-label">Jobs completed</div></div>
+    <div class="stat"><div class="stat-num">4.8&#9733;</div><div class="stat-label">Avg. rating</div></div>
+    <div class="stat"><div class="stat-num">200+</div><div class="stat-label">Verified pros</div></div>
+    <div class="stat"><div class="stat-num">30 min</div><div class="stat-label">Avg. response</div></div>
+  </div>
+
+  <!-- Categories -->
+  <section class="section">
+    <p class="section-label">Browse by category</p>
+    <h2 class="section-title">What do you need fixed?</h2>
+    <p class="section-sub">Tap a category to see available pros near you</p>
+
+    <div class="cat-grid">
+      <div class="cat-card" onclick="goPage('services')">
+        <div class="cat-icon">&#128688;</div>
+        <div class="cat-name">Plumber</div>
+      </div>
+      <div class="cat-card" onclick="goPage('services')">
+        <div class="cat-icon">&#9889;</div>
+        <div class="cat-name">Electrician</div>
+      </div>
+      <div class="cat-card" onclick="goPage('services')">
+        <div class="cat-icon">&#128663;</div>
+        <div class="cat-name">Mechanic</div>
+      </div>
+      <div class="cat-card" onclick="goPage('services')">
+        <div class="cat-icon">&#128296;</div>
+        <div class="cat-name">Carpenter</div>
+      </div>
+      <div class="cat-card" onclick="goPage('services')">
+        <div class="cat-icon">&#127912;</div>
+        <div class="cat-name">Painter</div>
+      </div>
+      <div class="cat-card" onclick="goPage('services')">
+        <div class="cat-icon">&#129529;</div>
+        <div class="cat-name">Cleaner</div>
+      </div>
+    </div>
+
+    <!-- How It Works -->
+    <p class="section-label" style="margin-top:2.5rem">How it works</p>
+    <h2 class="section-title">3 simple steps</h2>
+    <div class="how-steps">
+      <div class="step">
+        <div class="step-num">1</div>
+        <h4>Pick a service</h4>
+        <p>Browse by category or search for the help you need.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">2</div>
+        <h4>Choose a pro</h4>
+        <p>See ratings, reviews, and availability. Pick the best fit.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">3</div>
+        <h4>Book &amp; relax</h4>
+        <p>Fill in the details. Your pro shows up on time, every time.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Band -->
+  <div class="cta-band">
+    <h2>Ready to get it fixed?</h2>
+    <p>Hundreds of verified pros are available right now in your area.</p>
+    <button class="btn btn-amber" onclick="goPage('services')">Browse Providers &rarr;</button>
+  </div>
+
+  <footer>
+    <div class="footer-links">
+      <a>About</a><a>Terms</a><a>Privacy</a><a>Help</a><a>Contact</a>
+    </div>
+    &copy; 2025 LocalFix &mdash; Davangere
+  </footer>
+</div><!-- /page-home -->
+
+
+<!-- ============================================
+     PAGE 2: SERVICES LISTING
+     ============================================ -->
+<div id="page-services" class="page">
+  <section class="section">
+    <p class="section-label">Discover</p>
+    <h2 class="section-title">Service providers near you</h2>
+
+    <!-- Search Bar -->
+    <div class="search-bar">
+      <span class="search-icon">&#128269;</span>
+      <input
+        type="text"
+        id="search-input"
+        placeholder="Search by name, area or service..."
+      />
+      <select id="area-filter">
+        <option value="">All areas</option>
+        <option>Davangere City</option>
+        <option>Harihara</option>
+        <option>Vidyanagar</option>
+        <option>MCC B block</option>
+        <option>Nittuvalli</option>
+        <option>Shamnur</option>
+        <option>Saraswathi nagar</option>
+        <option>Vinobaganar</option>
+      </select>
+    </div>
+
+    <!-- Category Filter Buttons -->
+    <div class="filter-bar">
+      <button class="filter-btn active" onclick="setCategory('All', this)">All</button>
+      <button class="filter-btn" onclick="setCategory('Plumber', this)">Plumber</button>
+      <button class="filter-btn" onclick="setCategory('Electrician', this)">Electrician</button>
+      <button class="filter-btn" onclick="setCategory('Mechanic', this)">Mechanic</button>
+      <button class="filter-btn" onclick="setCategory('Carpenter', this)">Carpenter</button>
+      <button class="filter-btn" onclick="setCategory('Painter', this)">Painter</button>
+      <button class="filter-btn" onclick="setCategory('Cleaner', this)">Cleaner</button>
+    </div>
+
+    <!-- Provider Cards (rendered by JS) -->
+    <div class="card-grid" id="provider-grid">
+      <!-- Cards injected here by main.js → renderProviders() -->
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-links"><a>About</a><a>Terms</a><a>Privacy</a><a>Help</a></div>
+    &copy; 2025 LocalFix
+  </footer>
+</div><!-- /page-services -->
+
+
+<!-- ============================================
+     PAGE 3: PROVIDER PROFILE
+     ============================================ -->
+<div id="page-profile" class="page">
+
+  <!-- Profile Hero -->
+  <div class="profile-hero">
+    <div class="profile-back" onclick="goPage('services')">&larr; Back to listings</div>
+    <div class="profile-row">
+      <div class="profile-avatar" id="prof-avatar" style="background:#1D9E75;color:#fff">RK</div>
+      <div>
+        <div class="profile-name" id="prof-name">Rajan Kumar</div>
+        <div class="profile-meta">
+          <span id="prof-area">&#128205; MCC B block,Davangere</span>
+          <span id="prof-role">&#9889; Plumber</span>
+          <span id="prof-exp">&#9203; 8 yrs experience</span>
+          <span class="tag tag-green">Verified Pro</span>
+        </div>
+        <div class="profile-actions">
+          <button class="btn btn-amber" onclick="openBooking()">&#128197; Book now</button>
+          <button class="btn btn-secondary">&#9990; Call</button>
+          <button class="btn btn-secondary">&#128172; WhatsApp</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Profile Body -->
+  <div class="profile-body">
+
+    <!-- Left column -->
+    <div>
+      <div class="info-card">
+        <h3>About</h3>
+        <p style="font-size:13px;color:var(--muted);line-height:1.7">
+          Experienced plumber specialising in residential and commercial installations,
+          leak repairs, bathroom fittings, and drainage systems. Serving in Davangere for
+          8+ years with a 100% satisfaction guarantee on all jobs.
+        </p>
+      </div>
+
+      <div class="info-card">
+        <h3>Services offered</h3>
+        <div class="service-tags">
+          <span class="tag tag-green">Leak repair</span>
+          <span class="tag tag-green">Pipe fitting</span>
+          <span class="tag tag-green">Bathroom installation</span>
+          <span class="tag tag-green">Drainage</span>
+          <span class="tag tag-green">Water heater</span>
+          <span class="tag tag-blue">Emergency call</span>
+        </div>
+      </div>
+
+      <div class="info-card">
+        <h3>Customer reviews</h3>
+        <div class="review-item">
+          <div class="review-head">
+            <span class="review-name">Harsha</span>
+            <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+          </div>
+          <p class="review-text">Fixed our bathroom leak in under an hour. Very professional and clean work. Highly recommend!</p>
+        </div>
+        <div class="review-item">
+          <div class="review-head">
+            <span class="review-name">Chetan R</span>
+            <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+          </div>
+          <p class="review-text">Came on time, explained the issue clearly, charged exactly what was quoted. Will call again.</p>
+        </div>
+        <div class="review-item">
+          <div class="review-head">
+            <span class="review-name">Nithin nig</span>
+            <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+          </div>
+          <p class="review-text">Good work on the pipe replacement. Took a bit longer but quality was excellent.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right column (sidebar) -->
+    <div>
+      <div class="info-card">
+        <h3>Details</h3>
+        <div class="info-row"><span class="info-label">Rating</span>     <span id="prof-rating">4.9 (132)</span></div>
+        <div class="info-row"><span class="info-label">Rate</span>        <span id="prof-rate" style="font-weight:500">350/hr</span></div>
+        <div class="info-row"><span class="info-label">Response</span>    <span>~20 min</span></div>
+        <div class="info-row"><span class="info-label">Jobs done</span>   <span>340+</span></div>
+        <div class="info-row"><span class="info-label">Languages</span>   <span>Kannada, Hindi</span></div>
+        <div class="info-row"><span class="info-label">Status</span>      <span id="prof-avail-badge">Available</span></div>
+      </div>
+
+      <div class="info-card">
+        <h3>Availability</h3>
+        <div class="info-row"><span class="info-label">Mon–Sat</span>  <span>7 AM – 8 PM</span></div>
+        <div class="info-row"><span class="info-label">Sunday</span>   <span>9 AM – 2 PM</span></div>
+        <div class="info-row"><span class="info-label">Emergency</span><span class="tag tag-green">Yes</span></div>
+      </div>
+
+      <button class="btn btn-primary btn-full" onclick="openBooking()">
+        &#128197; Book this pro
+      </button>
+    </div>
+
+  </div><!-- /profile-body -->
+
+  <footer>
+    <div class="footer-links"><a>About</a><a>Terms</a><a>Privacy</a><a>Help</a></div>
+    &copy; 2025 LocalFix
+  </footer>
+</div><!-- /page-profile -->
+
+
+<!-- ============================================
+     PAGE 4: BOOKING FORM
+     ============================================ -->
+<div id="page-book" class="page">
+  <section class="section" style="padding-top:2rem;padding-bottom:3rem">
+    <p class="section-label">Schedule a visit</p>
+    <h2 class="section-title" style="margin-bottom:1.5rem">Book a service</h2>
+
+    <div class="form-wrap">
+      <div class="form-header">
+        <h2>&#128197; Booking request</h2>
+        <p>Fill in the details &mdash; your pro will confirm within 30 minutes</p>
+      </div>
+
+      <div class="form-body">
+        <!-- Booking note (dynamic provider info) -->
+        <div class="form-note" id="booking-note">
+          &#9989; Select a provider from the Services page to pre-fill this form.
+        </div>
+
+        <form id="booking-form" onsubmit="return false">
+
+          <!-- Name & Phone -->
+          <div class="field-row">
+            <div class="field">
+              <label for="b-name">Your name <span style="color:red">*</span></label>
+              <input type="text" id="b-name" placeholder="Full name" required />
+            </div>
+            <div class="field">
+              <label for="b-phone">Phone number <span style="color:red">*</span></label>
+              <input type="tel" id="b-phone" placeholder="10-digit mobile" required />
+            </div>
+          </div>
+
+          <!-- Service chips -->
+          <div class="field">
+            <label>Service needed</label>
+            <div class="service-chips">
+              <span class="chip" onclick="toggleChip(this)">Leak repair</span>
+              <span class="chip" onclick="toggleChip(this)">Pipe fitting</span>
+              <span class="chip" onclick="toggleChip(this)">Installation</span>
+              <span class="chip" onclick="toggleChip(this)">Wiring</span>
+              <span class="chip" onclick="toggleChip(this)">Repair</span>
+              <span class="chip" onclick="toggleChip(this)">Other</span>
+            </div>
+          </div>
+
+          <!-- Date & Time -->
+          <div class="field-row">
+            <div class="field">
+              <label for="b-date">Preferred date <span style="color:red">*</span></label>
+              <input type="date" id="b-date" required />
+            </div>
+            <div class="field">
+              <label for="b-time">Preferred time</label>
+              <select id="b-time">
+                <option>Morning (7–10 AM)</option>
+                <option>Late morning (10–12 PM)</option>
+                <option>Afternoon (12–4 PM)</option>
+                <option>Evening (4–8 PM)</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Address -->
+          <div class="field">
+            <label for="b-address">Your address <span style="color:red">*</span></label>
+            <input type="text" id="b-address" placeholder="Flat, building, street, area, Bengaluru" required />
+          </div>
+
+          <!-- Problem description -->
+          <div class="field">
+            <label for="b-desc">Describe the problem</label>
+            <textarea id="b-desc" placeholder="e.g. Pipe leaking under kitchen sink since yesterday..."></textarea>
+          </div>
+
+          <button type="button" class="btn btn-primary btn-full" onclick="submitBooking()">
+            Confirm Booking &rarr;
+          </button>
+
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-links"><a>About</a><a>Terms</a><a>Privacy</a><a>Help</a></div>
+    &copy; 2025 LocalFix
+  </footer>
+</div><!-- /page-book -->
+
+
+<!-- ============================================
+     PAGE 5: LOGIN / REGISTER
+     ============================================ -->
+<div id="page-auth" class="page">
+  <section class="section" style="padding-top:2rem;padding-bottom:3rem">
+
+    <div class="auth-wrap">
+
+      <!-- Tabs -->
+      <div class="auth-tabs">
+        <button class="auth-tab active" id="tab-login"    onclick="switchAuth('login')">Login</button>
+        <button class="auth-tab"         id="tab-register" onclick="switchAuth('register')">Register</button>
+      </div>
+
+      <div class="auth-card">
+
+        <!-- Top header -->
+        <div class="auth-top">
+          <h2 id="auth-title">Welcome back</h2>
+          <p  id="auth-sub">Login to manage your bookings</p>
+        </div>
+
+        <div class="auth-body">
+          <!-- Social login -->
+          <button class="social-btn">&#127758; Continue with Google</button>
+
+          <div class="divider">or continue with email</div>
+
+          <!-- Register-only fields (hidden by default) -->
+          <div id="reg-fields" style="display:none">
+            <div class="field-row">
+              <div class="field">
+                <label for="a-fname">First name</label>
+                <input type="text" id="a-fname" placeholder="Rajan" />
+              </div>
+              <div class="field">
+                <label for="a-lname">Last name</label>
+                <input type="text" id="a-lname" placeholder="Kumar" />
+              </div>
+            </div>
+            <div class="field">
+              <label for="a-role">I am a</label>
+              <select id="a-role">
+                <option>Customer (looking for services)</option>
+                <option>Service Provider (Pro)</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Email (always shown) -->
+          <div class="field">
+            <label for="a-email">Email address</label>
+            <input type="email" id="a-email" placeholder="you@email.com" />
+          </div>
+
+          <!-- Password (always shown) -->
+          <div class="field">
+            <label for="a-password">Password</label>
+            <input type="password" id="a-password" placeholder="&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;" />
+          </div>
+
+          <!-- Confirm password (register only) -->
+          <div id="confirm-field" style="display:none" class="field">
+            <label for="a-confirm">Confirm password</label>
+            <input type="password" id="a-confirm" placeholder="&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;" />
+          </div>
+
+          <!-- Forgot password (login only) -->
+          <div class="forgot" id="forgot-link">Forgot password?</div>
+
+          <!-- Submit button -->
+          <button class="btn btn-primary btn-full" id="auth-btn" onclick="submitAuth()">
+            Login to LocalFix
+          </button>
+
+          <!-- Switch link -->
+          <div class="auth-footer" id="auth-switch">
+            Don&rsquo;t have an account? <span onclick="switchAuth('register')">Register free</span>
+          </div>
+
+        </div><!-- /auth-body -->
+      </div><!-- /auth-card -->
+
+    </div><!-- /auth-wrap -->
+  </section>
+
+  <footer>
+    <div class="footer-links"><a>About</a><a>Terms</a><a>Privacy</a><a>Help</a></div>
+    &copy; 2025 LocalFix
+  </footer>
+</div><!-- /page-auth -->
+
+
+<!-- ============================================
+     SCRIPTS — loaded at end of body for speed
+     ============================================ -->
+<script src="js/main.js"></script>
+
+</body>
+</html>
