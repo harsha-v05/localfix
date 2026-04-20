@@ -163,7 +163,7 @@ function populateProfile(p) {
   setEl('prof-initials',   p.initials);
   setEl('prof-name',       p.name);
   setEl('prof-role',       `&#9889; ${p.role}`);
-  setEl('prof-area',       `&#128205; ${p.area}, Bengaluru`);
+  setEl('prof-area',       `&#128205; ${p.area}, Davangere`);
   setEl('prof-exp',        `&#9203; ${p.exp} experience`);
   setEl('prof-rating',     `&#9733; ${p.rating} (${p.reviews})`);
   setEl('prof-rate',       `&#8377;${p.rate}/hr`);
